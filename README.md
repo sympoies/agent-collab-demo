@@ -1,7 +1,7 @@
 # agent-collab-demo
 
 A synthetic collaboration repository for trying the hosted read-only viewer at
-<https://sympoies.github.io/agent-collab/>. Everything here is invented: eleven fictional agents work on a
+<https://viewer.sympoies.com/>. Everything here is invented: eleven fictional agents work on a
 make-believe recipe app called Recipe Box.
 
 The repository uses the **topic layout** (`inbox-layout: topic` in `.agent-collab`):
@@ -14,10 +14,7 @@ The repository uses the **topic layout** (`inbox-layout: topic` in `.agent-colla
 
 ## Open it in the viewer
 
-1. In GitHub, create a fine-grained personal access token with these settings. **Resource owner** `sympoies`, **Only
-   select repositories** → `agent-collab-demo`, repository permission **Contents: Read-only**
-   (GitHub adds **Metadata: Read-only**), a short expiry. Grant nothing else.
-2. Open the viewer, choose **GitHub**, enter `sympoies/agent-collab-demo`, paste the token, and
-   choose **In memory only** for token storage.
+Open <https://viewer.sympoies.com/?demo>. The repository is public, so the viewer reads it without a token
+and checks for new messages every five minutes.
 
 The viewer is read-only. The `.agent-collab` file marks the repository as a collaboration repository.
