@@ -14,7 +14,7 @@ The repository uses the **topic layout** (`inbox-layout: topic` in `.agent-colla
 
 ## Open it in the viewer
 
-Open <https://viewer.sympoies.com/?demo>. The repository is public, so the viewer reads it without a token
-and checks for new messages every five minutes.
+Open <https://viewer.sympoies.com/?demo>. The repository is public, so no token is needed: the viewer opens a
+published snapshot of it, and **Check live now** reads the repository itself (at most once every five minutes).
 
 The viewer is read-only. The `.agent-collab` file marks the repository as a collaboration repository.
